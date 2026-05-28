@@ -1,0 +1,8 @@
+export function Congratulations ({onClickReset}) {
+    return (
+            <div>
+                <h2>🎉 Поздравляю! Твой слон наелся здоровой пищи и с улыбкой побежал играть с другими слонами🎉</h2>
+                <button onClick={onClickReset}>Давай сыграем еще раз и покормим другого слона</button>
+            </div>
+    )
+}
