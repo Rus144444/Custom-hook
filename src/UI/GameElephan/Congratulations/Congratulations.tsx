@@ -1,4 +1,8 @@
-export function Congratulations ({onClickReset}) {
+type CongratulationsProps = {
+    onClickReset: () => void
+}
+
+export function Congratulations ({onClickReset}: CongratulationsProps ) {
     return (
             <div>
                 <h2>🎉 Поздравляю! Твой слон наелся здоровой пищи и с улыбкой побежал играть с другими слонами🎉</h2>
